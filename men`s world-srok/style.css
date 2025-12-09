@@ -1,0 +1,144 @@
+* {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.topnav {
+  background-color: #1a1a1a;
+  overflow: visible;
+  border-bottom: 5px solid #d4af37;
+  padding: 10px 0;
+  position: relative;
+  z-index: 100;
+  min-height: 60px;
+}
+
+.topnav a {
+  float: left;
+  color: #e8e8e8;
+  padding: 15px 14px;
+  text-decoration: none;
+  border-radius: 10px;
+  margin: 5px 10px;
+  font-size: 15px;
+  transition: 0.2s;
+  height: auto;
+  line-height: 1.4;
+}
+
+.topnav a:hover {
+  background-color: #d4af37;
+  color: #1a1a1a;
+}
+
+.topnav a.active {
+  background-color: #d4af37;
+  color: #1a1a1a;
+}
+
+.topnav a.split {
+  float: right;
+  background-color: #d4af37;
+  color: #1a1a1a;
+}
+
+.topnav input[type=text] {
+  float: right;
+  padding: 10px 40px;
+  border: 1px solid #d4af37;
+  margin-right: 20px;
+  font-size: 15px;
+  background-color: #0f0f0f;
+  color: #e8e8e8;
+  border-radius: 10px;
+  height: auto;
+  line-height: 2;
+}
+
+.topnav input[type=text]:focus {
+  outline: none;
+  border-color: #f0d876;
+  background-color: #262626;
+}
+
+.topnav b {
+  float: left;
+  background-color: #8b0000;
+  color: white;
+  padding: 15px 14px;
+  text-decoration: none;
+  border-radius: 10px;
+  margin: 5px 10px;
+  font-size: 15px;
+  transition: 0.2s;
+  height: auto;
+  line-height: 1.4;
+}
+
+.topnav b:hover {
+  background-color: #b30000;
+}
+
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+  float: left;
+}
+
+.dropdown > a::after {
+  content: " ▼";
+  font-size: 11px;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #262626;
+  min-width: 200px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+  z-index: 1000;
+  border: 2px solid #d4af37;
+  top: 100%;
+  left: 0;
+}
+
+.dropdown-content a {
+  color: #e8e8e8;
+  padding: 10px 16px;
+  text-decoration: none;
+  display: block;
+  float: none;
+  border-bottom: 1px solid #3a3a3a;
+  transition: 0.2s;
+  font-size: 14px;
+}
+
+.dropdown-content a:last-child {
+  border-bottom: none;
+}
+
+.dropdown-content a:hover {
+  background-color: #d4af37;
+  color: #1a1a1a;
+  padding-left: 20px;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.topnav c {
+  padding: 0px 16px;
+  font-size: 28px;
+  color: #d4af37;
+  font-weight: bold;
+  letter-spacing: 1px;
+  float: none;
+  position: absolute;
+  left: 50%;
+  top: 20px;
+  transform: translateX(-50%);
+}
+
+
+
